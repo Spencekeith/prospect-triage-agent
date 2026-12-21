@@ -6,6 +6,10 @@ You describe your product and your best customers in one text file, `rubric.md`.
 
 A personal project built on Kernel's public SDK. Not affiliated with Kernel.
 
+![The report, with one Tier A account open to show the best use case, quotes from the company's site and a draft reply](docs/report.png)
+
+*The report from a run on the sample list. The companies are stand-ins, not real signups.*
+
 ## What it does
 
 1. **Sorts the email.** Personal addresses (Gmail and similar) go to self-serve with no research. The tool never looks up the person.
