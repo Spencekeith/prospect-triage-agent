@@ -78,7 +78,7 @@ export async function deepDive(
     start_url: `https://${domain}`,
     start_replay: opts.replay,
     stealth: opts.stealth,
-    tags: { app: 'kernel-triage', mode: 'deep-dive' },
+    tags: { app: 'prospect-triage-agent', mode: 'deep-dive' },
   });
   if (opts.watch && browser.browser_live_view_url) console.log(`  watch the agent on ${domain}\n  ${browser.browser_live_view_url}`);
   const id = browser.session_id;

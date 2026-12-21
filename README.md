@@ -1,4 +1,4 @@
-# kernel-triage
+# prospect-triage-agent
 
 Signup triage for self-serve products. When someone signs up with a work email, this reads their company's public website in a [Kernel](https://www.kernel.sh) cloud browser, works out what kind of customer they are, and drafts the first reply.
 
@@ -20,8 +20,8 @@ A personal project built on Kernel's public SDK. Not affiliated with Kernel.
 You need Node 20 or later, a Kernel API key ([dashboard.onkernel.com](https://dashboard.onkernel.com)) and an Anthropic API key ([console.anthropic.com](https://console.anthropic.com)).
 
 ```bash
-git clone https://github.com/Spencekeith/kernel-triage.git
-cd kernel-triage
+git clone https://github.com/Spencekeith/prospect-triage-agent.git
+cd prospect-triage-agent
 npm install
 cp .env.example .env          # paste both keys into .env
 npm run triage -- --limit 3   # try three first

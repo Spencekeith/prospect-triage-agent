@@ -147,7 +147,7 @@ async function runOnce(kernel: Kernel, home: string, opts: CollectOpts, stealth:
     timeout_seconds: 300,
     start_replay: opts.replay,
     stealth,
-    tags: { app: 'kernel-triage' },
+    tags: { app: 'prospect-triage-agent' },
   });
   // The browser only lives for the length of one read, so the live view link is the way to watch it.
   if (opts.watch && browser.browser_live_view_url) console.log(`  watch ${home}\n  ${browser.browser_live_view_url}`);

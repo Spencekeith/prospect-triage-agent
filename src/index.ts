@@ -1,4 +1,4 @@
-// kernel-triage: runs triageSignup over a list and writes a report.
+// prospect-triage-agent: runs triageSignup over a list and writes a report.
 // Usage: npm run triage -- [signups.csv] [--limit 3] [--concurrency 3] [--replay] [--watch] [--rubric my-rubric.md]
 import 'dotenv/config';
 import { readFileSync, writeFileSync, mkdirSync } from 'node:fs';
